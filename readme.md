@@ -2,6 +2,7 @@
 
 A simple Instagram-style post card built using HTML, Tailwind CSS, and Font Awesome icons.
 This component displays a user profile, post image, like/comment/share buttons, and a comment input—similar to an Instagram feed UI.
+[Live@](https://arshainsta.netlify.app/)
 ## sample 
 ![image](./image.png)
 
